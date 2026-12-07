@@ -1,0 +1,56 @@
+======================================================================
+DIGITAL IMAGE ANALYSIS & FORENSICS PRACTICAL REPORT
+======================================================================
+Generated On          : 2026-12-07 16:51:18
+Source Image Filename : input.jpg
+Source Image Path     : C:\Users\acer\.gemini\antigravity\scratch\digital-image-forensics-practical\input.jpg
+Original SHA-256 (Pre) : 2000b7e134dc047ac9d5d732c3b3609d29664f62063e7e3e6c60c73a4c1eb4a5
+Original SHA-256 (Post): 2000b7e134dc047ac9d5d732c3b3609d29664f62063e7e3e6c60c73a4c1eb4a5
+Integrity Verification: PASS (Original file unmodified)
+
+----------------------------------------------------------------------
+1. IMAGE DIMENSIONS & CHANNEL PROPERTIES
+----------------------------------------------------------------------
+Width (pixels)        : 640
+Height (pixels)       : 480
+Color Channels        : 3
+Pixel Data Type       : uint8
+
+----------------------------------------------------------------------
+2. RESIZING DETAILS
+----------------------------------------------------------------------
+Scale Factor          : 0.5x
+Original Resolution   : 640 x 480
+Resized Resolution    : 320 x 240
+Interpolation Method  : cv2.INTER_AREA (downscaling)
+
+----------------------------------------------------------------------
+3. PIXEL VALUE INSPECTION AT SELECTED (x, y) COORDINATES
+----------------------------------------------------------------------
+Point 1 (50, 50)     -> BGR=(220, 60, 30) | Grayscale=69
+Point 2 (320, 240)   -> BGR=(40, 200, 230) | Grayscale=191
+Point 3 (550, 400)   -> BGR=(80, 49, 210) | Grayscale=101
+
+----------------------------------------------------------------------
+4. GENERATED DERIVATIVE ARTIFACTS
+----------------------------------------------------------------------
+Grayscale Image       : output_grayscale.png
+Resized Image         : output_resized.png
+Intensity Histogram   : output_histogram.png
+Text Analysis Report  : image_analysis_report.txt
+
+----------------------------------------------------------------------
+5. FORENSIC PRECAUTIONS & METHODOLOGY NOTES
+----------------------------------------------------------------------
+- Evidence Preservation: The original input file was opened strictly in
+  read-only mode and was never overwritten or modified. All processed
+  outputs (grayscale, resized, histogram, and report) were saved as
+  separate derivative files, verified via pre/post SHA-256 hashing.
+- Channel Order (BGR vs. RGB): OpenCV loads color images in BGR
+  (Blue, Green, Red) channel order rather than standard RGB
+  (Red, Green, Blue). Pixel values reported above explicitly preserve
+  OpenCV's BGR order to prevent misinterpretation during analysis.
+- Coordinate Indexing: Image coordinates are specified as (x, y)
+  (horizontal column x, vertical row y), while NumPy arrays index
+  pixels as image[y, x]. Bounds checking prevents invalid memory access.
+======================================================================
